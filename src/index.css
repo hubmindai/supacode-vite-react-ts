@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body { margin: 0; padding: 0; }
+  body {
+    @apply bg-cream text-ink font-sans;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display italic font-medium;
+    letter-spacing: -0.012em;
+    line-height: 1.1;
+  }
+  :focus-visible { outline: 2px solid #D85A3E; outline-offset: 2px; }
+}
